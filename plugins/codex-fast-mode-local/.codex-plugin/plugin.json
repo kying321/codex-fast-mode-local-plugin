@@ -1,0 +1,41 @@
+{
+  "name": "codex-fast-mode-local",
+  "version": "0.1.0",
+  "description": "Read-only audit workflow and guarded runbook for local macOS Codex.app fast-mode UI gate diagnostics.",
+  "author": {
+    "name": "jokenrobot",
+    "email": "jokenrobot@example.com",
+    "url": "https://github.com/kying321"
+  },
+  "homepage": "https://github.com/kying321/codex-fast-mode-local-plugin",
+  "repository": "https://github.com/kying321/codex-fast-mode-local-plugin",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "fast-mode",
+    "electron",
+    "macos",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Fast Mode Local",
+    "shortDescription": "Audit local Codex fast-mode state",
+    "longDescription": "A local-first Codex plugin with one skill for auditing macOS Codex.app fast-mode UI gate state, distinguishing UI visibility from service_tier routing, and preparing a guarded rollback-aware resource patch only after explicit user approval.",
+    "developerName": "jokenrobot",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "LocalDiagnostics"
+    ],
+    "websiteURL": "https://github.com/kying321/codex-fast-mode-local-plugin",
+    "privacyPolicyURL": "https://github.com/kying321/codex-fast-mode-local-plugin",
+    "termsOfServiceURL": "https://github.com/kying321/codex-fast-mode-local-plugin",
+    "defaultPrompt": [
+      "Use $codex-fast-mode-local to audit my local Codex fast-mode setup.",
+      "Use $codex-fast-mode-local to prepare a rollback-aware Codex.app patch plan.",
+      "Use $codex-fast-mode-local to verify fast UI state separately from service_tier routing."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

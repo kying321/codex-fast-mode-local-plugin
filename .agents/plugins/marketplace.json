@@ -1,0 +1,20 @@
+{
+  "name": "codex-fast-mode-local-marketplace",
+  "interface": {
+    "displayName": "Codex Fast Mode Local"
+  },
+  "plugins": [
+    {
+      "name": "codex-fast-mode-local",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-fast-mode-local"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
