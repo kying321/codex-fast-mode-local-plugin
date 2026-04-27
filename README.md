@@ -11,6 +11,7 @@ The bundled script is read-only. The macOS resource patch runbook is guarded and
 
 ## Contents
 
+- `skills/codex-fast-mode-local/` for generic skill marketplace indexing.
 - `plugins/codex-fast-mode-local/.codex-plugin/plugin.json`
 - `plugins/codex-fast-mode-local/skills/codex-fast-mode-local/SKILL.md`
 - `plugins/codex-fast-mode-local/skills/codex-fast-mode-local/scripts/audit_codex_fast_mode.py`
@@ -19,7 +20,7 @@ The bundled script is read-only. The macOS resource patch runbook is guarded and
 ## Quick Audit
 
 ```bash
-python3 plugins/codex-fast-mode-local/skills/codex-fast-mode-local/scripts/audit_codex_fast_mode.py --app /Applications/Codex.app --json
+python3 skills/codex-fast-mode-local/scripts/audit_codex_fast_mode.py --app /Applications/Codex.app --json
 ```
 
 ## Install
@@ -28,7 +29,7 @@ Use this repository as a Codex plugin source or copy the skill folder into your 
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R plugins/codex-fast-mode-local/skills/codex-fast-mode-local "${CODEX_HOME:-$HOME/.codex}/skills/"
+cp -R skills/codex-fast-mode-local "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
 ## Safety

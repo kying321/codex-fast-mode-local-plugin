@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Fast Mode Local"
+  short_description: "Audit and guard local Codex fast-mode setup"
+  default_prompt: "Use $codex-fast-mode-local to audit my local Codex fast-mode UI gate and service_tier routing without touching live execution."
